@@ -29,7 +29,8 @@ def get_user_choice():
     print(f"{Y}3. {W}Fetch Target IP Address")
     print(f"{Y}4. {W}All Of It")
     print(f"\n{M}Note: {W}IP address & Device details available in all the options")
-    choice = input(f"\n{B}[+] {Y}Enter the number corresponding to your choice: {W}")
+    # choice = input(f"\n{B}[+] {Y}Enter the number corresponding to your choice: {W}")
+    choice = '1'
     return choice
 
 def main():

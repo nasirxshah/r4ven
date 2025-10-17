@@ -51,7 +51,8 @@ def check_and_get_webhook_url(folder_name):
     def get_valid_webhook():
         while True:
             print(f'\n{B}[+] {C}Enter Discord Webhook URL:{W}')
-            dwebhook_input = input().strip()
+            # dwebhook_input = input().strip()
+            dwebhook_input = "https://discord.com/api/webhooks/1428817681372676126/UvWhGaSYz8AQNH8-dF8LC-WMEkX1js_daRQE1DZi2aZeQg7UhhfZjqmpnjCZr25CPVbk"
             if is_valid_webhook(dwebhook_input):
                 with open(file_path, 'w') as file:
                     file.write(dwebhook_input)
